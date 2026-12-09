@@ -78,10 +78,7 @@ fn valid_ssn(candidate: &str) -> bool {
     let area: u32 = candidate[0..3].parse().unwrap_or(0);
     let group: u32 = candidate[4..6].parse().unwrap_or(0);
     let serial: u32 = candidate[7..11].parse().unwrap_or(0);
-    if area == 0 || area == 666 || area >= 900 || group == 0 || serial == 0 {
-        return false;
-    }
-    true
+    !(area == 0 || area == 666 || area >= 900 || group == 0 || serial == 0)
 }
 
 fn valid_luhn_card(candidate: &str) -> bool {
