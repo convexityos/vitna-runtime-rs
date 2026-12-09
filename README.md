@@ -9,7 +9,12 @@ Single-binary Apache-2.0 Rust LLM gateway data plane for `vitna-runtime` and
 
 ## Install
 
-Prebuilt SHA-256 verified single binaries are published on [GitHub Releases](https://github.com/convexityos/vitna-runtime-rs/releases) for Linux (`x86_64`, `aarch64`), macOS (`aarch64`, `x86_64`), and Windows (`x86_64`).
+```bash
+# Homebrew (macOS and Linux)
+brew install convexityos/tap/vitna-runtime-rs
+```
+
+Prebuilt SHA-256 verified single binaries are also published on [GitHub Releases](https://github.com/convexityos/vitna-runtime-rs/releases) for Linux (`x86_64`, `aarch64`), macOS (`aarch64`, `x86_64`), and Windows (`x86_64`).
 
 Or build from source (Rust 1.85+):
 
